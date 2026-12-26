@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>EFnav: Asynchronous RGB–Event Fusion for Reactive Quadrupedal Navigation</title>
+<meta name="description" content="EFnav research project on asynchronous RGB and event observations for quadruped navigation.">
+<link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script><script defer src="site.js"></script>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><span aria-hidden="true"></span> EFnav</div>
+<h1 id="title">Asynchronous RGB–Event Fusion for Reactive Quadrupedal Navigation</h1>
+<div id="authors"></div><div id="affiliation"></div>
+<nav id="links" aria-label="Project resources"></nav>
+<div id="venue"></div>
+</header>
+<noscript>Enable JavaScript to load the project content and demonstrations.</noscript>
+<section id="demos" aria-label="Overview video" hidden>
+<div id="overview" class="player"></div><p class="caption">Quadruped navigation with RGB and event observations.</p>
+</section>
+<section id="summary"><h2>Abstract</h2><p id="abstract"></p></section>
+<section id="method">
+<h2>Method Overview</h2>
+<figure id="architecture" hidden></figure>
+<p>EFnav uses a Transformer-based policy to fuse asynchronous RGB and event histories with the robot’s current navigation state, generating velocity commands for reactive navigation and obstacle avoidance.</p>
+<h3 id="sampling">Asynchronous Visual History Sampling</h3>
+<figure id="diagram" aria-labelledby="sampling">
+<div class="clock"><label for="time">Decision time <output id="now" for="time"></output></label><button id="play" type="button">Play</button></div>
+<input id="time" type="range" min="1000" max="3000" step="20" value="1140" aria-describedby="hint">
+<div id="hint">Drag to explore the previous second in 20 ms steps.</div>
+<div class="history">
+<span></span><div class="zones"><span>Earlier &middot; sparse</span><span>Recent &middot; dense</span></div>
+<b>RGB <small>10 Hz</small></b><div class="track rgb" id="rgb"></div>
+<b>Event <small>50 Hz</small></b><div class="track event" id="event"></div>
+<span></span><div class="ticks"><span>&minus;1 s</span><span>&minus;0.5 s</span><span>Now</span></div>
+</div>
+<div class="readout"><div><strong>Latest RGB</strong><span id="frame"></span></div><div><strong>Event window</strong><span id="window"></span></div><div><strong>Visual tokens</strong><span id="tokens"></span></div></div>
+<figcaption>Solid marks are retained for fusion. Faint marks are skipped. Ideal timing, without sensor delays.</figcaption>
+</figure>
+</section>
+<div id="experiments"></div>
+<section id="evaluation" hidden><h2>Quantitative Results</h2><figure id="results" hidden></figure></section>
+<section id="citation" hidden><h2>BibTeX</h2><pre id="bibtex"></pre><button id="copy">Copy BibTeX</button></section>
+<footer>EFnav <a href="#title">Back to top ↑</a></footer>
+</main>
+</body></html>
